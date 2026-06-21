@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PUNB | Perbadanan Usahawan Nasional Berhad</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="assets/img/favicon.png">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+<header>
+  <div class="wrap header-row">
+    <a href="index.html" class="logo"><img src="assets/img/logo.png" alt="PUNB"></a>
+    <nav class="main-nav">
+      <a href="index.html" class="active">Home</a>
+      <div class="nav-drop">
+        <button>About Us <svg class="chev icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="dropdown">
+          <a href="#">Corporate Profile</a>
+          <a href="#">Board of Directors</a>
+          <a href="#">Management Team</a>
+          <a href="#">Subsidiaries</a>
+        </div>
+      </div>
+      <div class="nav-drop">
+        <button>Information <svg class="chev icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="dropdown">
+          <a href="#">Annual Reports</a>
+          <a href="#">Newsroom</a>
+          <a href="#">Media</a>
+          <a href="#">Careers</a>
+        </div>
+      </div>
+      <a href="rakan-usahawan.html" class="">Rakan Usahawan</a>
+      <a href="#">Contact Us</a>
+    </nav>
+    <div class="header-actions">
+      <a href="#" class="btn btn--teal">Apply for Financing</a>
+      <button class="lang-btn">EN</button>
+      <button class="icon-btn" id="a11yBtn" aria-label="Accessibility">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"/><path d="M10 16.5l2 -3l2 3m-2 -3v-2l3 -1m-6 0l3 1"/><path d="M11.5 7.5a.5 .5 0 1 0 1 0a.5 .5 0 1 0 -1 0" fill="currentColor"/></svg>
+      </button>
+      <button class="icon-btn" aria-label="Search">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7"/><path d="M21 21l-6 -6"/></svg>
+      </button>
+      <button class="icon-btn burger" id="burgerBtn" aria-label="Menu">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-nav" id="mobileNav">
+    <a href="index.html">Home</a>
+    <a href="#">About Us</a>
+    <a href="#">Information</a>
+    <a href="rakan-usahawan.html">Rakan Usahawan</a>
+    <a href="#">Contact Us</a>
+    <a href="#" class="btn btn--teal" style="margin-top:14px;justify-content:center;">Apply for Financing</a>
+  </div>
+</header>
+
+<!-- ===================== HERO ===================== -->
+<section class="hero" id="heroSlider">
+  <div class="hero-bg"><img src="assets/img/herobanner.png" alt="PUNB hero"></div>
+  <div class="hero-overlay"></div>
+  <div class="wrap">
+    <div class="hero-content reveal in">
+      <h1>Pioneering the Path to Bumiputera Entrepreneurial Excellence</h1>
+      <p>PUNB empowers Bumiputera entrepreneurs with financing and business support to achieve excellence.</p>
+      <div class="hero-btns">
+        <a href="#services" class="btn btn--teal">Discover Our Solutions</a>
+        <a href="#" class="btn btn--ghost">More About PUNB</a>
+      </div>
+    </div>
+  </div>
+  <button class="hero-nav prev" id="heroPrev" aria-label="Previous">
+    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6l6 6"/></svg>
+  </button>
+  <button class="hero-nav next" id="heroNext" aria-label="Next">
+    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6l-6 6"/></svg>
+  </button>
+  <div class="hero-dots" id="heroDots">
+    <button class="active"></button><button></button><button></button><button></button>
+  </div>
+</section>
+
+<!-- ===================== SERVICES ===================== -->
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="services-head">
+      <div class="section-head reveal">
+        <span class="kicker">Product and Services</span>
+        <h2>Championing <span class="accent">Bumiputera Entrepreneurs</span>,<br>Every Step of the Way</h2>
+      </div>
+    </div>
+    <div class="svc-track-wrap">
+      <div class="svc-track" id="svcTrack">
+        <div class="svc-card reveal">
+          <div class="svc-bg"><img src="assets/img/business-financing.png" alt="Business Financing"></div>
+          <div class="svc-overlay">
+            <h3>Business Financing</h3>
+            <p>PUNB provides business financing to develop and empower Bumiputera entrepreneurs along with their businesses to be viable and resilient.</p>
+          </div>
+        </div>
+        <div class="svc-card reveal" data-delay="1">
+          <div class="svc-bg"><img src="assets/img/entrepreneur.png" alt="Entrepreneur Development"></div>
+          <div class="svc-overlay">
+            <h3>Entrepreneur Development</h3>
+            <p>PUNB provides business support to assist Bumiputera business operations and management towards more robust governance. This is PUNB's uniqueness.</p>
+          </div>
+        </div>
+        <div class="svc-card reveal" data-delay="2">
+          <div class="svc-bg"><img src="assets/img/prosper-hartanah.png" alt="PROSPER Hartanah"></div>
+          <div class="svc-overlay">
+            <h3>PROSPER Hartanah</h3>
+            <p>Choose PUNB Property to run your business at a strategic location.</p>
+          </div>
+        </div>
+        <div class="svc-card reveal" data-delay="3">
+          <div class="svc-bg"><img src="assets/img/special-incentives.jpg" alt="Special Incentives"></div>
+          <div class="svc-overlay">
+            <h3>Special Incentives</h3>
+            <p>PUNB provides business financing to develop and empower bumiputera entrepreneur and their businesses to be viable and resilient.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="svc-nav">
+      <button class="round-btn" id="svcPrev"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6l6 6"/></svg></button>
+      <button class="round-btn" id="svcNext"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6l-6 6"/></svg></button>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== NEWS ===================== -->
+<section class="news">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="kicker" style="text-align:center;display:block;">News &amp; Announcements</span>
+      <h2>Stay up-to-date with<br><span class="accent">Latest News &amp; Announcements</span></h2>
+    </div>
+    <div class="news-grid">
+      <div class="news-card reveal">
+        <div class="news-thumb"><img src="assets/img/news-1.png" alt="Program Latihan Gearbox – Modul Lanjutan [Sabah]"></div>
+        <div class="news-body">
+          <div class="news-meta"><span>2 April 2026</span><span class="news-tag">Announcement</span></div>
+          <h4>Program Latihan Gearbox – Modul Lanjutan [Sabah]</h4>
+        </div>
+      </div>
+      <div class="news-card reveal" data-delay="1">
+        <div class="news-thumb"><img src="assets/img/news-2.png" alt="Tahniah dan Selamat Datang Ahli Lembaga Pengarah PUNB"></div>
+        <div class="news-body">
+          <div class="news-meta"><span>1 April 2026</span><span class="news-tag">Announcement</span></div>
+          <h4>Tahniah dan Selamat Datang Ahli Lembaga Pengarah PUNB</h4>
+        </div>
+      </div>
+      <div class="news-card reveal" data-delay="2">
+        <div class="news-thumb"><img src="assets/img/news-3.png" alt="PUNB rolls out lower financing rate amid rising business costs"></div>
+        <div class="news-body">
+          <div class="news-meta"><span>2 January 2026</span><span class="news-tag">News - PUNB Corporate</span></div>
+          <h4>PUNB rolls out lower financing rate amid rising business costs</h4>
+        </div>
+      </div>
+      <div class="news-card reveal" data-delay="3">
+        <div class="news-thumb"><img src="assets/img/news-4.png" alt="PUNB cuts Prosper Grow financing rate to 3.5% to support Bumiputera entrepreneurs"></div>
+        <div class="news-body">
+          <div class="news-meta"><span>2 April 2026</span><span class="news-tag">News - PUNB Corporate</span></div>
+          <h4>PUNB cuts Prosper Grow financing rate to 3.5% to support Bumiputera entrepreneurs</h4>
+        </div>
+      </div>
+    </div>
+    <div class="news-cta reveal"><a href="#" class="btn btn--teal">See All News &amp; Announcements</a></div>
+  </div>
+</section>
+
+<!-- ===================== SUCCESS STORY ===================== -->
+<section class="success">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="kicker" style="text-align:center;display:block;">Success Story</span>
+      <h2>Real Entrepreneurs. Real Growth. <span class="accent">Real Impact.</span></h2>
+      <p style="margin:14px auto 0;text-align:center;">Discover how PUNB financing and business support have helped businesses expand, create jobs, and strengthen local industries.</p>
+    </div>
+    <div class="success-card-wrap">
+      <button class="round-btn" id="storyPrev"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6l6 6"/></svg></button>
+      <div class="success-card reveal">
+        <div class="success-img">
+          <img src="assets/img/ikhlas-resmi.png" alt="Ikhlas Resmi (M) Sdn. Bhd. — Turning Water Challenges Into Meaningful Impact">
+        </div>
+        <div class="success-info">
+          <h4>Ikhlas Resmi (M) Sdn. Bhd.</h4>
+          <span class="success-tag">Water Treatment &amp; Environmental Solutions</span>
+          <p>Ikhlas Resmi (M) Sdn. Bhd. is a Malaysian environmental engineering company specializing in industrial water treatment and wastewater management solutions. Established in 1999, the company is committed to delivering practical, cost-effective technologies that help industries improve environmental sustainability while supporting cleaner water resources and stronger communities.</p>
+        </div>
+      </div>
+      <button class="round-btn" id="storyNext"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6l-6 6"/></svg></button>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CTA BAND ===================== -->
+<section class="cta-band cta-band--directory">
+  <div class="wrap">
+    <div class="cta-content reveal">
+      <h2>Products and Services by Rakan Usahawan PUNB</h2>
+      <p>Browse our Entrepreneur Directory to connect with and learn from successful Bumiputera entrepreneurs who have benefited from PUNB's funding and support. Discover inspiring stories and business insights.</p>
+      <a href="rakan-usahawan.html" class="btn" style="background:#fff;color:var(--teal-dark);">Visit The Directory</a>
+    </div>
+  </div>
+</section>
+
+
+<footer>
+  <div class="wrap foot-top">
+    <div class="foot-brand">
+      <img src="assets/img/logo.png" alt="PUNB">
+      <p>Perbadanan Usahawan Nasional Berhad (PUNB) is a government-linked organisation dedicated to empowering Bumiputera entrepreneurs through Shariah-compliant financing, strategic business support, and capacity-building programmes that foster sustainable business growth and long-term success.</p>
+      <div class="foot-social">
+        <a href="#" aria-label="Facebook"><svg class="icon" style="width:16px;height:16px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M7 10v4h3v7h4v-7h3l1 -4h-4v-2a1 1 0 0 1 1 -1h3v-4h-3a5 5 0 0 0 -5 5v2h-3"/></svg></a>
+        <a href="#" aria-label="Twitter"><svg class="icon" style="width:16px;height:16px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M22 4.01c-1 .49 -1.98 .68 -3 .99c-1.121 -1.265 -2.783 -1.335 -4.38 -.737s-2.643 2.06 -2.62 3.737v1c-3.245 .083 -6.135 -1.395 -8 -4c0 0 -4.182 7.433 4 11c-1.872 1.247 -3.739 2.088 -6 2c3.308 1.803 6.913 2.423 10.034 1.517c3.58 -1.04 6.522 -3.723 7.651 -7.742a13.84 13.84 0 0 0 .497 -3.753c0 -.249 1.51 -2.772 1.818 -4.013z"/></svg></a>
+        <a href="#" aria-label="Instagram"><svg class="icon" style="width:16px;height:16px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="4"/><circle cx="12" cy="12" r="3"/><path d="M16.5 7.5l0 .01"/></svg></a>
+        <a href="#" aria-label="LinkedIn"><svg class="icon" style="width:16px;height:16px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l4.5 0l0 16l-4.5 0z"/><path d="M9.5 8.5l4 0l0 2c1 -1.5 2.5 -2.5 4.5 -2.5c3 0 4.5 2 4.5 5.5l0 6.5l-4.5 0l0 -5.5c0 -1.5 -.5 -2.5 -2 -2.5c-1.2 0 -2 .8 -2.3 1.6c-.1 .3 -.2 .7 -.2 1.1l0 5.3l-4 0l0 -11.5z"/></svg></a>
+        <a href="#" aria-label="YouTube"><svg class="icon" style="width:16px;height:16px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8a4 4 0 0 1 4 -4h12a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-12a4 4 0 0 1 -4 -4v-8z"/><path d="M10 9l5 3l-5 3z"/></svg></a>
+      </div>
+    </div>
+    <div class="foot-col">
+      <h5>Organisation</h5>
+      <a href="#">About PUNB</a>
+      <a href="#">Leadership</a>
+      <a href="#">Subsidiaries</a>
+      <a href="#">Annual Reports</a>
+      <a href="#">Careers</a>
+      <a href="#">Newsroom</a>
+      <a href="#">Media</a>
+    </div>
+    <div class="foot-col">
+      <h5>Financing</h5>
+      <a href="#">SME Financing</a>
+      <a href="#">Startup Booster</a>
+      <a href="#">Franchise</a>
+      <a href="#">Calculator</a>
+      <h5 style="margin-top:30px;">Programmes</h5>
+      <a href="#">PROSPER Impact / Nova</a>
+      <a href="#">PROSPER Grow</a>
+      <a href="#">PROSPER Hartanah</a>
+      <a href="#">Mentorship</a>
+    </div>
+    <div class="foot-col">
+      <h5>Contact</h5>
+      <a href="#">Contact Us</a>
+      <a href="#">Disclaimer</a>
+      <p style="font-size:13.2px;color:#9aa3bb;margin-top:18px;">Operating Hours</p>
+      <div class="foot-hours">
+        <span>MON – THU: 8:30 AM – 5:00 PM</span>
+        <span>FRI: 8:30 AM – 4:30 PM</span>
+        <span>SAT – SUN: Closed</span>
+      </div>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <p>Copyright Reserved &copy; 2026 PERBADANAN USAHAWAN NASIONAL BERHAD | 199101010745 (221057-V)</p>
+    <div class="foot-links">
+      <a href="#">Disclaimer</a>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Security Policy</a>
+    </div>
+    <p>Last Update: 9 June 2026</p>
+  </div>
+</footer>
+
+<!-- ===================== ACCESSIBILITY PANEL ===================== -->
+<div class="a11y-panel" id="a11yPanel" role="dialog" aria-label="Accessibility settings">
+  <div class="a11y-head">
+    <span>Accessibility</span>
+    <div class="a11y-head-actions">
+      <button class="a11y-reset" id="a11yReset">Reset</button>
+      <button id="a11yClose" aria-label="Close">
+        <svg class="icon" style="width:16px;height:16px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6l-12 12"/><path d="M6 6l12 12"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="a11y-body">
+
+    <div class="a11y-section">
+      <h5>Display Adjustments</h5>
+
+      <div class="a11y-slider-row" data-key="scale">
+        <div class="a11y-slider-label"><span>Content Scaling</span><span class="a11y-slider-value">100%</span></div>
+        <div class="a11y-slider-control">
+          <button class="a11y-step minus" aria-label="Decrease content scaling">&minus;</button>
+          <div class="a11y-track"><div class="a11y-fill"></div></div>
+          <button class="a11y-step plus" aria-label="Increase content scaling">+</button>
+        </div>
+      </div>
+
+      <div class="a11y-slider-row" data-key="fontsize">
+        <div class="a11y-slider-label"><span>Font Size</span><span class="a11y-slider-value">0</span></div>
+        <div class="a11y-slider-control">
+          <button class="a11y-step minus" aria-label="Decrease font size">&minus;</button>
+          <div class="a11y-track"><div class="a11y-fill"></div></div>
+          <button class="a11y-step plus" aria-label="Increase font size">+</button>
+        </div>
+      </div>
+
+      <div class="a11y-slider-row" data-key="lineheight">
+        <div class="a11y-slider-label"><span>Line Height</span><span class="a11y-slider-value">0</span></div>
+        <div class="a11y-slider-control">
+          <button class="a11y-step minus" aria-label="Decrease line height">&minus;</button>
+          <div class="a11y-track"><div class="a11y-fill"></div></div>
+          <button class="a11y-step plus" aria-label="Increase line height">+</button>
+        </div>
+      </div>
+
+      <div class="a11y-slider-row" data-key="letterspacing">
+        <div class="a11y-slider-label"><span>Letter Spacing</span><span class="a11y-slider-value">0</span></div>
+        <div class="a11y-slider-control">
+          <button class="a11y-step minus" aria-label="Decrease letter spacing">&minus;</button>
+          <div class="a11y-track"><div class="a11y-fill"></div></div>
+          <button class="a11y-step plus" aria-label="Increase letter spacing">+</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="a11y-section">
+      <h5>Quick Toggles</h5>
+      <div class="a11y-toggle-grid">
+
+        <button class="a11y-toggle" data-effect="invert">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor" stroke="none"/></svg>
+          <span>Invert Colors</span>
+        </button>
+
+        <button class="a11y-toggle" data-effect="mono">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><line x1="5.5" y1="5.5" x2="18.5" y2="18.5"/></svg>
+          <span>Monochrome</span>
+        </button>
+
+        <button class="a11y-toggle" data-effect="darkcontrast" data-group="contrast">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <span>Dark Contrast</span>
+        </button>
+
+        <button class="a11y-toggle" data-effect="lightcontrast" data-group="contrast">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 3v2.2M12 18.8v2.2M4.2 12H2M22 12h-2.2M5.4 5.4l1.6 1.6M17 17l1.6 1.6M18.6 5.4l-1.6 1.6M7 17l-1.6 1.6"/></svg>
+          <span>Light Contrast</span>
+        </button>
+
+        <button class="a11y-toggle" data-effect="lowsat" data-group="saturation">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c4 5 6 7.5 6 10a6 6 0 1 1-12 0c0-2.5 2-5 6-10z"/><line x1="9.5" y1="15" x2="14.5" y2="15"/></svg>
+          <span>Low Saturation</span>
+        </button>
+
+        <button class="a11y-toggle" data-effect="highsat" data-group="saturation">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c4 5 6 7.5 6 10a6 6 0 1 1-12 0c0-2.5 2-5 6-10z"/><line x1="9.5" y1="15" x2="14.5" y2="15"/><line x1="12" y1="12.5" x2="12" y2="17.5"/></svg>
+          <span>High Saturation</span>
+        </button>
+
+        <button class="a11y-toggle" data-effect="highlightlinks">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M9 15l6 -6"/><path d="M11 6l.463 -.536a5 5 0 0 1 7.072 7.072l-.535 .464"/><path d="M13 18l-.397 .534a5.068 5.068 0 0 1 -7.127 0a4.972 4.972 0 0 1 0 -7.071l.524 -.535"/></svg>
+          <span>Highlight Links</span>
+        </button>
+
+        <button class="a11y-toggle" data-effect="highlightheadings">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4v6a6 6 0 0 0 12 0v-6"/><path d="M4 20h16"/></svg>
+          <span>Highlight Headings</span>
+        </button>
+
+        <button class="a11y-toggle" data-effect="screenreader">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M15 8a5 5 0 0 1 0 8"/><path d="M17.7 5a9 9 0 0 1 0 14"/><path d="M6 15h-1a1 1 0 0 1 -1 -1v-4a1 1 0 0 1 1 -1h1l3.5 -4.5a.8 .8 0 0 1 1.5 .5v14a.8 .8 0 0 1 -1.5 .5l-3.5 -4.5"/></svg>
+          <span>Screen Reader</span>
+        </button>
+
+        <button class="a11y-toggle" data-effect="readmode">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M3 19a9 9 0 0 1 9 0a9 9 0 0 1 9 0"/><path d="M3 6a9 9 0 0 1 9 0a9 9 0 0 1 9 0"/><path d="M3 6l0 13"/><path d="M12 6l0 13"/><path d="M21 6l0 13"/></svg>
+          <span>Read Mode</span>
+        </button>
+
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ===================== CHATBOT ===================== -->
+<div class="chat-panel" id="chatPanel">
+  <div class="chat-head">
+    <span>AI Assistant powered by PUNB</span>
+    <button id="chatClose" aria-label="Close">
+      <svg class="icon" style="width:16px;height:16px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6l-12 12"/><path d="M6 6l12 12"/></svg>
+    </button>
+  </div>
+  <div class="chat-body">
+    <div class="chat-bubble">
+      <div class="chat-avatar">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><circle cx="9.5" cy="9.5" r="1"/><circle cx="14.5" cy="9.5" r="1"/><path d="M9 14a3.5 3.5 0 0 0 6 0"/></svg>
+      </div>
+      <div>
+        <div class="chat-msg">Hi there!<br><br>I'm your PUNB Virtual Assistant — here to help you explore financing options, business support programmes, entrepreneur directory, and digital services.<br><br>What would you like to know today?</div>
+        <div class="chat-time">Just Now</div>
+      </div>
+    </div>
+  </div>
+  <div class="chat-input">
+    <input type="text" placeholder="Type your message...">
+    <button aria-label="Send">
+      <svg class="icon" style="width:16px;height:16px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14l11 -11"/><path d="M21 3l-6.5 18a.55 .55 0 0 1 -1 0l-3.5 -7l-7 -3.5a.55 .55 0 0 1 0 -1l18 -6.5"/></svg>
+    </button>
+  </div>
+</div>
+<button class="chat-fab" id="chatFab" aria-label="Open chat">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M8 9h8"/><path d="M8 13h6"/><path d="M11.5 19l-3.5 -3h-2a3 3 0 0 1 -3 -3v-7a3 3 0 0 1 3 -3h11a3 3 0 0 1 3 3v7a3 3 0 0 1 -3 3h-2.5l-3 3z"/></svg>
+</button>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rakan Usahawan | PUNB</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="assets/img/favicon.png">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+<header>
+  <div class="wrap header-row">
+    <a href="index.html" class="logo"><img src="assets/img/logo.png" alt="PUNB"></a>
+    <nav class="main-nav">
+      <a href="index.html" class="">Home</a>
+      <div class="nav-drop">
+        <button>About Us <svg class="chev icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="dropdown">
+          <a href="#">Corporate Profile</a>
+          <a href="#">Board of Directors</a>
+          <a href="#">Management Team</a>
+          <a href="#">Subsidiaries</a>
+        </div>
+      </div>
+      <div class="nav-drop">
+        <button>Information <svg class="chev icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="dropdown">
+          <a href="#">Annual Reports</a>
+          <a href="#">Newsroom</a>
+          <a href="#">Media</a>
+          <a href="#">Careers</a>
+        </div>
+      </div>
+      <a href="rakan-usahawan.html" class="active">Rakan Usahawan</a>
+      <a href="#">Contact Us</a>
+    </nav>
+    <div class="header-actions">
+      <a href="#" class="btn btn--teal">Apply for Financing</a>
+      <button class="lang-btn">EN</button>
+      <button class="icon-btn" id="a11yBtn" aria-label="Accessibility">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"/><path d="M10 16.5l2 -3l2 3m-2 -3v-2l3 -1m-6 0l3 1"/><path d="M11.5 7.5a.5 .5 0 1 0 1 0a.5 .5 0 1 0 -1 0" fill="currentColor"/></svg>
+      </button>
+      <button class="icon-btn" aria-label="Search">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7"/><path d="M21 21l-6 -6"/></svg>
+      </button>
+      <button class="icon-btn burger" id="burgerBtn" aria-label="Menu">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-nav" id="mobileNav">
+    <a href="index.html">Home</a>
+    <a href="#">About Us</a>
+    <a href="#">Information</a>
+    <a href="rakan-usahawan.html">Rakan Usahawan</a>
+    <a href="#">Contact Us</a>
+    <a href="#" class="btn btn--teal" style="margin-top:14px;justify-content:center;">Apply for Financing</a>
+  </div>
+</header>
+
+<!-- ===================== PAGE HERO ===================== -->
+<section class="page-hero">
+  <div class="wrap">
+    <div class="breadcrumb reveal">
+      <a href="index.html">Home</a>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6l-6 6"/></svg>
+      <span>Rakan Usahawan</span>
+    </div>
+    <h1 class="reveal" data-delay="1">Products and Services by Rakan Usahawan PUNB</h1>
+    <p class="reveal" data-delay="2">PUNB empowers Bumiputera entrepreneurs with financing and business support to achieve excellence. Browse our directory to discover the businesses they've built.</p>
+  </div>
+</section>
+
+<!-- ===================== FILTER BAR ===================== -->
+<section>
+  <div class="wrap">
+    <div class="filter-card reveal">
+      <div class="filter-field">
+        <label>State</label>
+        <div class="control">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11a3 3 0 1 0 6 0a3 3 0 0 0 -6 0"/><path d="M17.657 16.657l-4.243 4.243a2 2 0 0 1 -2.827 0l-4.244 -4.243a8 8 0 1 1 11.314 0z"/></svg>
+          <select>
+            <option>All States</option>
+            <option>Putrajaya</option><option>Melaka</option><option>Terengganu</option><option>Selangor</option>
+            <option>Negeri Sembilan</option><option>Sarawak</option><option>Kuala Lumpur</option><option>Kedah</option>
+            <option>Kelantan</option><option>Pahang</option><option>Johor</option><option>Pulau Pinang</option>
+            <option>Perak</option><option>Sabah</option><option>Perlis</option><option>Labuan</option>
+          </select>
+        </div>
+      </div>
+      <div class="filter-field">
+        <label>Industry</label>
+        <div class="control">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7v-2a2 2 0 0 1 2 -2h4a2 2 0 0 1 2 2v2"/></svg>
+          <select>
+            <option>All Industries</option>
+            <option>Clothing, Textile &amp; Accessories</option><option>Engineering Services/Products</option>
+            <option>SME-Services</option><option>Health Services</option><option>Petroleum Products</option>
+            <option>IT &amp; Communication Technology</option><option>Food and Beverages</option>
+            <option>Printing &amp; Advertising</option><option>Retail</option><option>Motor Vehicles</option>
+            <option>Pharmacy</option><option>Education</option><option>Professional</option>
+          </select>
+        </div>
+      </div>
+      <div class="filter-field">
+        <label>Company Name</label>
+        <div class="control">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7"/><path d="M21 21l-6 -6"/></svg>
+          <input type="text" placeholder="Search Rakan Usahawan...">
+        </div>
+      </div>
+      <a href="#" id="filterApply" class="btn btn--teal filter-go">Apply</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== HIGHLIGHTS ===================== -->
+<section class="highlights">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="kicker">Featured Opportunities</span>
+      <h2>Trending Businesses From Our <span class="accent">Rakan Usahawan</span></h2>
+    </div>
+    <div class="highlight-grid">
+      <div class="h-card hc1 reveal">
+        <div class="deco"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round"><path d="M22 9l-10 -6l-10 6l10 6z"/><path d="M6 10.6v5.4a6 3 0 0 0 12 0v-5.4"/></svg></div>
+        <h3>Affordable Education Financing</h3>
+        <p>PUNB education financing solutions are designed to make higher learning accessible for Bumiputera students.</p>
+        <a href="#" class="learn">Learn more <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="h-card hc2 reveal" data-delay="1">
+        <div class="deco"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h18v13h-18z"/><path d="M12 8v13"/><path d="M3 8a4 2 0 0 1 8 0v0h-8z"/><path d="M21 8a4 2 0 0 0 -8 0v0h8z"/></svg></div>
+        <h3>Gift, Souvenir &amp; Floral Businesses</h3>
+        <p>Discover Rakan Usahawan specialising in gifts, souvenirs and floral arrangements for every occasion.</p>
+        <a href="#" class="learn">Learn more <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="h-card hc3 reveal" data-delay="2">
+        <div class="deco"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round"><path d="M5 11l4 4l10 -10"/><path d="M3 17l4 4l13 -13"/></svg></div>
+        <h3>Cleaning and Sanitary Industry</h3>
+        <p>Connect with trusted Rakan Usahawan providing laundry, sanitation and facility cleaning services.</p>
+        <a href="#" class="learn">Learn more <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== DIRECTORY (with industry facet sidebar) ===================== -->
+<section class="directory">
+  <div class="wrap">
+    <div class="directory-head reveal">
+      <div class="section-head" style="margin:0;">
+        <span class="kicker">Rakan Usahawan Directory</span>
+        <h2>Meet the <span class="accent">Entrepreneurs</span> We Support</h2>
+      </div>
+      <p class="directory-count" id="directoryCount">Showing <strong>1–26</strong> of <strong>2,300+</strong> registered businesses</p>
+    </div>
+
+    <div class="directory-layout">
+      <!-- ---- Industry facet sidebar ---- -->
+      <aside class="filter-side reveal">
+        <div class="filter-side-head">
+          <h4>Filter by Industry</h4>
+          <button class="filter-clear" id="filterClear">Clear all</button>
+        </div>
+        <div class="filter-search-mini">
+          <input type="text" id="industrySearch" placeholder="Search industry...">
+        </div>
+        <div class="active-chips" id="activeChips"></div>
+        <div class="filter-list" id="filterList">
+        <div class="filter-row" data-value="Clothing, Textile & Accessories">
+          <input type="checkbox" id="ind-0">
+          <label for="ind-0">Clothing, Textile & Accessories</label>
+          <span class="filter-count">0</span>
+        </div>
+        <div class="filter-row" data-value="Engineering Services/Products">
+          <input type="checkbox" id="ind-1">
+          <label for="ind-1">Engineering Services/Products</label>
+          <span class="filter-count">0</span>
+        </div>
+        <div class="filter-row" data-value="SME-Services">
+          <input type="checkbox" id="ind-2">
+          <label for="ind-2">SME-Services</label>
+          <span class="filter-count">0</span>
+        </div>
+        <div class="filter-row" data-value="Health Services">
+          <input type="checkbox" id="ind-3">
+          <label for="ind-3">Health Services</label>
+          <span class="filter-count">0</span>
+        </div>
+        <div class="filter-row" data-value="Petroleum Products">
+          <input type="checkbox" id="ind-4">
+          <label for="ind-4">Petroleum Products</label>
+          <span class="filter-count">0</span>
+        </div>
+        <div class="filter-row" data-value="IT & Communication Technology">
+          <input type="checkbox" id="ind-5">
+          <label for="ind-5">IT & Communication Technology</label>
+          <span class="filter-count">0</span>
+        </div>
+        <div class="filter-row" data-value="Food and Beverages">
+          <input type="checkbox" id="ind-6">
+          <label for="ind-6">Food and Beverages</label>
+          <span class="filter-count">0</span>
+        </div>
+        <div class="filter-row" data-value="Printing & Advertising">
+          <input type="checkbox" id="ind-7">
+          <label for="ind-7">Printing & Advertising</label>
+          <span class="filter-count">0</span>
+        </div>
+        <div class="filter-row" data-value="SME-Wood">
+          <input type="checkbox" id="ind-8">
+          <label for="ind-8">SME-Wood</label>
+          <span class="filter-count">0</span>
+        </div>
+        <div class="filter-row" data-value="Retail">
+          <input type="checkbox" id="ind-9">
+          <label for="ind-9">Retail</label>
+          <span class="filter-count">0</span>
+        </div>
+        <div class="filter-row" data-value="Motor Vehicles">
+          <input type="checkbox" id="ind-10">
+          <label for="ind-10">Motor Vehicles</label>
+          <span class="filter-count">0</span>
+        </div>
+        <div class="filter-row" data-value="Pharmacy">
+          <input type="checkbox" id="ind-11">
+          <label for="ind-11">Pharmacy</label>
+          <span class="filter-count">0</span>
+        </div>
+        <div class="filter-row extra" data-value="Aquaculture/Agricultural Products">
+          <input type="checkbox" id="ind-12">
+          <label for="ind-12">Aquaculture/Agricultural Products</label>
+          <span class="filter-count">0</span>
+        </div>
+        <div class="filter-row extra" data-value="Trade">
+          <input type="checkbox" id="ind-13">
+          <label for="ind-13">Trade</label>
+          <span class="filter-count">0</span>
+        </div>
+        <div class="filter-row extra" data-value="Education">
+          <input type="checkbox" id="ind-14">
+          <label for="ind-14">Education</label>
+          <span class="filter-count">0</span>
+        </div>
+        <div class="filter-row extra" data-value="Motorcycles & Bicycles">
+          <input type="checkbox" id="ind-15">
+          <label for="ind-15">Motorcycles & Bicycles</label>
+          <span class="filter-count">0</span>
+        </div>
+        <div class="filter-row extra" data-value="Professional">
+          <input type="checkbox" id="ind-16">
+          <label for="ind-16">Professional</label>
+          <span class="filter-count">0</span>
+        </div>
+        <div class="filter-row extra" data-value="Books & Stationery">
+          <input type="checkbox" id="ind-17">
+          <label for="ind-17">Books & Stationery</label>
+          <span class="filter-count">0</span>
+        </div>
+        <div class="filter-row extra" data-value="Others">
+          <input type="checkbox" id="ind-18">
+          <label for="ind-18">Others</label>
+          <span class="filter-count">0</span>
+        </div>
+        <div class="filter-row extra" data-value="Pet Food/Pet Stores">
+          <input type="checkbox" id="ind-19">
+          <label for="ind-19">Pet Food/Pet Stores</label>
+          <span class="filter-count">0</span>
+        </div>
+        <div class="filter-row extra" data-value="Optical Shops">
+          <input type="checkbox" id="ind-20">
+          <label for="ind-20">Optical Shops</label>
+          <span class="filter-count">0</span>
+        </div>
+        <div class="filter-row extra" data-value="Cosmetics & Beauty Treatment">
+          <input type="checkbox" id="ind-21">
+          <label for="ind-21">Cosmetics & Beauty Treatment</label>
+          <span class="filter-count">0</span>
+        </div>
+        <div class="filter-row extra" data-value="SME-Plastics">
+          <input type="checkbox" id="ind-22">
+          <label for="ind-22">SME-Plastics</label>
+          <span class="filter-count">0</span>
+        </div>
+        <div class="filter-row extra" data-value="Home Appliances & Equipment">
+          <input type="checkbox" id="ind-23">
+          <label for="ind-23">Home Appliances & Equipment</label>
+          <span class="filter-count">0</span>
+        </div>
+        <div class="filter-row extra" data-value="Sports & Recreational Equipment">
+          <input type="checkbox" id="ind-24">
+          <label for="ind-24">Sports & Recreational Equipment</label>
+          <span class="filter-count">0</span>
+        </div>
+        <div class="filter-row extra" data-value="SME-Electrical/Electronic Products">
+          <input type="checkbox" id="ind-25">
+          <label for="ind-25">SME-Electrical/Electronic Products</label>
+          <span class="filter-count">0</span>
+        </div>
+        <div class="filter-row extra" data-value="Hotels & Resorts">
+          <input type="checkbox" id="ind-26">
+          <label for="ind-26">Hotels & Resorts</label>
+          <span class="filter-count">0</span>
+        </div>
+        <div class="filter-row extra" data-value="Jewelry & Watches">
+          <input type="checkbox" id="ind-27">
+          <label for="ind-27">Jewelry & Watches</label>
+          <span class="filter-count">0</span>
+        </div>
+        <div class="filter-row extra" data-value="SME-Civil Engineering">
+          <input type="checkbox" id="ind-28">
+          <label for="ind-28">SME-Civil Engineering</label>
+          <span class="filter-count">0</span>
+        </div>
+        <div class="filter-row extra" data-value="Laundry & Sanitation Services">
+          <input type="checkbox" id="ind-29">
+          <label for="ind-29">Laundry & Sanitation Services</label>
+          <span class="filter-count">0</span>
+        </div>
+        <div class="filter-row extra" data-value="Event Management">
+          <input type="checkbox" id="ind-30">
+          <label for="ind-30">Event Management</label>
+          <span class="filter-count">0</span>
+        </div>
+        <div class="filter-row extra" data-value="SME-Building Materials">
+          <input type="checkbox" id="ind-31">
+          <label for="ind-31">SME-Building Materials</label>
+          <span class="filter-count">0</span>
+        </div>
+        <div class="filter-row extra" data-value="SME-Health Related">
+          <input type="checkbox" id="ind-32">
+          <label for="ind-32">SME-Health Related</label>
+          <span class="filter-count">0</span>
+        </div>
+        <div class="filter-row extra" data-value="Gifts, Souvenirs & Flowers">
+          <input type="checkbox" id="ind-33">
+          <label for="ind-33">Gifts, Souvenirs & Flowers</label>
+          <span class="filter-count">0</span>
+        </div>
+        <div class="filter-row extra" data-value="SME-Steel">
+          <input type="checkbox" id="ind-34">
+          <label for="ind-34">SME-Steel</label>
+          <span class="filter-count">0</span>
+        </div>
+        <div class="filter-row extra" data-value="SME-Rubber">
+          <input type="checkbox" id="ind-35">
+          <label for="ind-35">SME-Rubber</label>
+          <span class="filter-count">0</span>
+        </div>
+        <div class="filter-row extra" data-value="SME-Minerals Non-Metallic">
+          <input type="checkbox" id="ind-36">
+          <label for="ind-36">SME-Minerals Non-Metallic</label>
+          <span class="filter-count">0</span>
+        </div>
+        </div>
+        <button class="filter-toggle-more" id="filterToggleMore">Show all 37 industries</button>
+      </aside>
+
+      <!-- ---- Directory grid ---- -->
+      <div class="dir-grid" id="dirGrid">
+      <div class="dir-card dc-1 reveal" data-industry="Professional">
+        <h4>2A Capital Sdn Bhd</h4>
+        <p class="dir-meta">Selangor &middot; Professional</p>
+        <span class="dir-link">View Profile <span aria-hidden="true">&rarr;</span></span>
+      </div>
+      <div class="dir-card dc-2 reveal" data-industry="Engineering Services/Products">
+        <h4>2Y Communications Engineering</h4>
+        <p class="dir-meta">Terengganu &middot; Engineering Services/Products</p>
+        <span class="dir-link">View Profile <span aria-hidden="true">&rarr;</span></span>
+      </div>
+      <div class="dir-card dc-3 reveal" data-industry="Event Management">
+        <h4>303 EVENTS</h4>
+        <p class="dir-meta">Sabah &middot; Event Management</p>
+        <span class="dir-link">View Profile <span aria-hidden="true">&rarr;</span></span>
+      </div>
+      <div class="dir-card dc-4 reveal" data-industry="Trade">
+        <h4>3Q City Enterprise</h4>
+        <p class="dir-meta">Sarawak &middot; Trade</p>
+        <span class="dir-link">View Profile <span aria-hidden="true">&rarr;</span></span>
+      </div>
+      <div class="dir-card dc-5 reveal" data-industry="Health Services">
+        <h4>3R Dental & Medical Services Sdn Bhd</h4>
+        <p class="dir-meta">Kuala Lumpur &middot; Health Services</p>
+        <span class="dir-link">View Profile <span aria-hidden="true">&rarr;</span></span>
+      </div>
+      <div class="dir-card dc-6 reveal" data-industry="Food and Beverages">
+        <h4>A & J Food Tech Sdn. Bhd.</h4>
+        <p class="dir-meta">Kuala Lumpur &middot; Food and Beverages</p>
+        <span class="dir-link">View Profile <span aria-hidden="true">&rarr;</span></span>
+      </div>
+      <div class="dir-card dc-1 reveal" data-industry="Motor Vehicles">
+        <h4>A H H Tyre & Service Centre</h4>
+        <p class="dir-meta">Melaka &middot; Motor Vehicles</p>
+        <span class="dir-link">View Profile <span aria-hidden="true">&rarr;</span></span>
+      </div>
+      <div class="dir-card dc-2 reveal" data-industry="Pharmacy">
+        <h4>A Med Plus Pharmacy PLT</h4>
+        <p class="dir-meta">Sabah &middot; Pharmacy</p>
+        <span class="dir-link">View Profile <span aria-hidden="true">&rarr;</span></span>
+      </div>
+      <div class="dir-card dc-3 reveal" data-industry="Aquaculture/Agricultural Products">
+        <h4>A.N. Green Prosperity Sdn Bhd</h4>
+        <p class="dir-meta">Pahang &middot; Aquaculture/Agricultural Products</p>
+        <span class="dir-link">View Profile <span aria-hidden="true">&rarr;</span></span>
+      </div>
+      <div class="dir-card dc-4 reveal" data-industry="Trade">
+        <h4>A&A Empire Sdn. Bhd.</h4>
+        <p class="dir-meta">Putrajaya &middot; Trade</p>
+        <span class="dir-link">View Profile <span aria-hidden="true">&rarr;</span></span>
+      </div>
+      <div class="dir-card dc-5 reveal" data-industry="Motor Vehicles">
+        <h4>AAG Workshop</h4>
+        <p class="dir-meta">Kelantan &middot; Motor Vehicles</p>
+        <span class="dir-link">View Profile <span aria-hidden="true">&rarr;</span></span>
+      </div>
+      <div class="dir-card dc-6 reveal" data-industry="Food and Beverages">
+        <h4>Aaira Seafood</h4>
+        <p class="dir-meta">Pahang &middot; Food and Beverages</p>
+        <span class="dir-link">View Profile <span aria-hidden="true">&rarr;</span></span>
+      </div>
+      <div class="dir-card dc-1 reveal" data-industry="SME-Services">
+        <h4>AARLA SDN BHD</h4>
+        <p class="dir-meta">Melaka &middot; SME-Services</p>
+        <span class="dir-link">View Profile <span aria-hidden="true">&rarr;</span></span>
+      </div>
+      <div class="dir-card dc-2 reveal" data-industry="Printing & Advertising">
+        <h4>AB Design & Printing</h4>
+        <p class="dir-meta">Kedah &middot; Printing & Advertising</p>
+        <span class="dir-link">View Profile <span aria-hidden="true">&rarr;</span></span>
+      </div>
+      <div class="dir-card dc-3 reveal" data-industry="Retail">
+        <h4>Abu Legacy</h4>
+        <p class="dir-meta">Selangor &middot; Retail</p>
+        <span class="dir-link">View Profile <span aria-hidden="true">&rarr;</span></span>
+      </div>
+      <div class="dir-card dc-4 reveal" data-industry="Motor Vehicles">
+        <h4>ACS Racing Sdn Bhd</h4>
+        <p class="dir-meta">Kuala Lumpur &middot; Motor Vehicles</p>
+        <span class="dir-link">View Profile <span aria-hidden="true">&rarr;</span></span>
+      </div>
+      <div class="dir-card dc-5 reveal" data-industry="IT & Communication Technology">
+        <h4>AD Nano Technology Sdn Bhd</h4>
+        <p class="dir-meta">Johor &middot; IT & Communication Technology</p>
+        <span class="dir-link">View Profile <span aria-hidden="true">&rarr;</span></span>
+      </div>
+      <div class="dir-card dc-6 reveal" data-industry="Health Services">
+        <h4>Adawiah Healthcare</h4>
+        <p class="dir-meta">Johor &middot; Health Services</p>
+        <span class="dir-link">View Profile <span aria-hidden="true">&rarr;</span></span>
+      </div>
+      <div class="dir-card dc-1 reveal" data-industry="Education">
+        <h4>Akademi Memandu Nasrom Sdn Bhd</h4>
+        <p class="dir-meta">Kelantan &middot; Education</p>
+        <span class="dir-link">View Profile <span aria-hidden="true">&rarr;</span></span>
+      </div>
+      <div class="dir-card dc-2 reveal" data-industry="Clothing, Textile & Accessories">
+        <h4>Al Falah House of Tailor (M) Sdn Bhd</h4>
+        <p class="dir-meta">Selangor &middot; Clothing, Textile & Accessories</p>
+        <span class="dir-link">View Profile <span aria-hidden="true">&rarr;</span></span>
+      </div>
+      <div class="dir-card dc-3 reveal" data-industry="Engineering Services/Products">
+        <h4>Almaz Architects Sdn Bhd</h4>
+        <p class="dir-meta">Kuala Lumpur &middot; Engineering Services/Products</p>
+        <span class="dir-link">View Profile <span aria-hidden="true">&rarr;</span></span>
+      </div>
+      <div class="dir-card dc-4 reveal" data-industry="Jewelry & Watches">
+        <h4>Amenda Jewels Enterprise</h4>
+        <p class="dir-meta">Johor &middot; Jewelry & Watches</p>
+        <span class="dir-link">View Profile <span aria-hidden="true">&rarr;</span></span>
+      </div>
+      <div class="dir-card dc-5 reveal" data-industry="SME-Services">
+        <h4>Ameqin Sepakat</h4>
+        <p class="dir-meta">Perlis &middot; SME-Services</p>
+        <span class="dir-link">View Profile <span aria-hidden="true">&rarr;</span></span>
+      </div>
+      <div class="dir-card dc-6 reveal" data-industry="Cosmetics & Beauty Treatment">
+        <h4>Anggun Aesthetic Sdn Bhd</h4>
+        <p class="dir-meta">Kuala Lumpur &middot; Cosmetics & Beauty Treatment</p>
+        <span class="dir-link">View Profile <span aria-hidden="true">&rarr;</span></span>
+      </div>
+      <div class="dir-card dc-1 reveal" data-industry="Motor Vehicles">
+        <h4>Aslam Towing</h4>
+        <p class="dir-meta">Melaka &middot; Motor Vehicles</p>
+        <span class="dir-link">View Profile <span aria-hidden="true">&rarr;</span></span>
+      </div>
+      <div class="dir-card dc-2 reveal" data-industry="Health Services">
+        <h4>Astana Dental Sdn. Bhd.</h4>
+        <p class="dir-meta">Kuala Lumpur &middot; Health Services</p>
+        <span class="dir-link">View Profile <span aria-hidden="true">&rarr;</span></span>
+      </div>
+      </div>
+    </div>
+
+    <div class="pagination" id="pagination">
+      <button class="page-btn nav-arrow prev"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6l6 6"/></svg></button>
+      <button class="page-btn active" data-page="1">1</button>
+      <button class="page-btn" data-page="2">2</button>
+      <button class="page-btn" data-page="3">3</button>
+      <button class="page-btn" data-page="4">4</button>
+      <span class="page-dots">&hellip;</span>
+      <button class="page-btn" data-page="89">89</button>
+      <button class="page-btn nav-arrow next"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6l-6 6"/></svg></button>
+    </div>
+  </div>
+</section>
+
+
+<!-- ===================== CTA BAND ===================== -->
+<section class="cta-band">
+  <div class="cta-figure">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l18 0"/><path d="M9 8l1 0"/><path d="M9 12l1 0"/><path d="M9 16l1 0"/><path d="M14 8l1 0"/><path d="M14 12l1 0"/><path d="M14 16l1 0"/><path d="M5 21v-16a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v16"/></svg>
+  </div>
+  <div class="wrap">
+    <div class="cta-content reveal">
+      <h2>Are You a Bumiputera Entrepreneur?</h2>
+      <p>Join the Rakan Usahawan directory and get discovered by customers, partners, and investors looking to support Bumiputera-owned businesses.</p>
+      <a href="#" class="btn" style="background:#fff;color:var(--teal-dark);">Apply for Financing</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot-top">
+    <div class="foot-brand">
+      <img src="assets/img/logo.png" alt="PUNB">
+      <p>Perbadanan Usahawan Nasional Berhad (PUNB) is a government-linked organisation dedicated to empowering Bumiputera entrepreneurs through Shariah-compliant financing, strategic business support, and capacity-building programmes that foster sustainable business growth and long-term success.</p>
+      <div class="foot-social">
+        <a href="#" aria-label="Facebook"><svg class="icon" style="width:16px;height:16px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M7 10v4h3v7h4v-7h3l1 -4h-4v-2a1 1 0 0 1 1 -1h3v-4h-3a5 5 0 0 0 -5 5v2h-3"/></svg></a>
+        <a href="#" aria-label="Twitter"><svg class="icon" style="width:16px;height:16px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M22 4.01c-1 .49 -1.98 .68 -3 .99c-1.121 -1.265 -2.783 -1.335 -4.38 -.737s-2.643 2.06 -2.62 3.737v1c-3.245 .083 -6.135 -1.395 -8 -4c0 0 -4.182 7.433 4 11c-1.872 1.247 -3.739 2.088 -6 2c3.308 1.803 6.913 2.423 10.034 1.517c3.58 -1.04 6.522 -3.723 7.651 -7.742a13.84 13.84 0 0 0 .497 -3.753c0 -.249 1.51 -2.772 1.818 -4.013z"/></svg></a>
+        <a href="#" aria-label="Instagram"><svg class="icon" style="width:16px;height:16px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="4"/><circle cx="12" cy="12" r="3"/><path d="M16.5 7.5l0 .01"/></svg></a>
+        <a href="#" aria-label="LinkedIn"><svg class="icon" style="width:16px;height:16px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l4.5 0l0 16l-4.5 0z"/><path d="M9.5 8.5l4 0l0 2c1 -1.5 2.5 -2.5 4.5 -2.5c3 0 4.5 2 4.5 5.5l0 6.5l-4.5 0l0 -5.5c0 -1.5 -.5 -2.5 -2 -2.5c-1.2 0 -2 .8 -2.3 1.6c-.1 .3 -.2 .7 -.2 1.1l0 5.3l-4 0l0 -11.5z"/></svg></a>
+        <a href="#" aria-label="YouTube"><svg class="icon" style="width:16px;height:16px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8a4 4 0 0 1 4 -4h12a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-12a4 4 0 0 1 -4 -4v-8z"/><path d="M10 9l5 3l-5 3z"/></svg></a>
+      </div>
+    </div>
+    <div class="foot-col">
+      <h5>Organisation</h5>
+      <a href="#">About PUNB</a>
+      <a href="#">Leadership</a>
+      <a href="#">Subsidiaries</a>
+      <a href="#">Annual Reports</a>
+      <a href="#">Careers</a>
+      <a href="#">Newsroom</a>
+      <a href="#">Media</a>
+    </div>
+    <div class="foot-col">
+      <h5>Financing</h5>
+      <a href="#">SME Financing</a>
+      <a href="#">Startup Booster</a>
+      <a href="#">Franchise</a>
+      <a href="#">Calculator</a>
+      <h5 style="margin-top:30px;">Programmes</h5>
+      <a href="#">PROSPER Impact / Nova</a>
+      <a href="#">PROSPER Grow</a>
+      <a href="#">PROSPER Hartanah</a>
+      <a href="#">Mentorship</a>
+    </div>
+    <div class="foot-col">
+      <h5>Contact</h5>
+      <a href="#">Contact Us</a>
+      <a href="#">Disclaimer</a>
+      <p style="font-size:13.2px;color:#9aa3bb;margin-top:18px;">Operating Hours</p>
+      <div class="foot-hours">
+        <span>MON – THU: 8:30 AM – 5:00 PM</span>
+        <span>FRI: 8:30 AM – 4:30 PM</span>
+        <span>SAT – SUN: Closed</span>
+      </div>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <p>Copyright Reserved &copy; 2026 PERBADANAN USAHAWAN NASIONAL BERHAD | 199101010745 (221057-V)</p>
+    <div class="foot-links">
+      <a href="#">Disclaimer</a>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Security Policy</a>
+    </div>
+    <p>Last Update: 9 June 2026</p>
+  </div>
+</footer>
+
+<!-- ===================== ACCESSIBILITY PANEL ===================== -->
+<div class="a11y-panel" id="a11yPanel" role="dialog" aria-label="Accessibility settings">
+  <div class="a11y-head">
+    <span>Accessibility</span>
+    <div class="a11y-head-actions">
+      <button class="a11y-reset" id="a11yReset">Reset</button>
+      <button id="a11yClose" aria-label="Close">
+        <svg class="icon" style="width:16px;height:16px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6l-12 12"/><path d="M6 6l12 12"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="a11y-body">
+
+    <div class="a11y-section">
+      <h5>Display Adjustments</h5>
+
+      <div class="a11y-slider-row" data-key="scale">
+        <div class="a11y-slider-label"><span>Content Scaling</span><span class="a11y-slider-value">100%</span></div>
+        <div class="a11y-slider-control">
+          <button class="a11y-step minus" aria-label="Decrease content scaling">&minus;</button>
+          <div class="a11y-track"><div class="a11y-fill"></div></div>
+          <button class="a11y-step plus" aria-label="Increase content scaling">+</button>
+        </div>
+      </div>
+
+      <div class="a11y-slider-row" data-key="fontsize">
+        <div class="a11y-slider-label"><span>Font Size</span><span class="a11y-slider-value">0</span></div>
+        <div class="a11y-slider-control">
+          <button class="a11y-step minus" aria-label="Decrease font size">&minus;</button>
+          <div class="a11y-track"><div class="a11y-fill"></div></div>
+          <button class="a11y-step plus" aria-label="Increase font size">+</button>
+        </div>
+      </div>
+
+      <div class="a11y-slider-row" data-key="lineheight">
+        <div class="a11y-slider-label"><span>Line Height</span><span class="a11y-slider-value">0</span></div>
+        <div class="a11y-slider-control">
+          <button class="a11y-step minus" aria-label="Decrease line height">&minus;</button>
+          <div class="a11y-track"><div class="a11y-fill"></div></div>
+          <button class="a11y-step plus" aria-label="Increase line height">+</button>
+        </div>
+      </div>
+
+      <div class="a11y-slider-row" data-key="letterspacing">
+        <div class="a11y-slider-label"><span>Letter Spacing</span><span class="a11y-slider-value">0</span></div>
+        <div class="a11y-slider-control">
+          <button class="a11y-step minus" aria-label="Decrease letter spacing">&minus;</button>
+          <div class="a11y-track"><div class="a11y-fill"></div></div>
+          <button class="a11y-step plus" aria-label="Increase letter spacing">+</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="a11y-section">
+      <h5>Quick Toggles</h5>
+      <div class="a11y-toggle-grid">
+
+        <button class="a11y-toggle" data-effect="invert">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor" stroke="none"/></svg>
+          <span>Invert Colors</span>
+        </button>
+
+        <button class="a11y-toggle" data-effect="mono">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><line x1="5.5" y1="5.5" x2="18.5" y2="18.5"/></svg>
+          <span>Monochrome</span>
+        </button>
+
+        <button class="a11y-toggle" data-effect="darkcontrast" data-group="contrast">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <span>Dark Contrast</span>
+        </button>
+
+        <button class="a11y-toggle" data-effect="lightcontrast" data-group="contrast">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 3v2.2M12 18.8v2.2M4.2 12H2M22 12h-2.2M5.4 5.4l1.6 1.6M17 17l1.6 1.6M18.6 5.4l-1.6 1.6M7 17l-1.6 1.6"/></svg>
+          <span>Light Contrast</span>
+        </button>
+
+        <button class="a11y-toggle" data-effect="lowsat" data-group="saturation">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c4 5 6 7.5 6 10a6 6 0 1 1-12 0c0-2.5 2-5 6-10z"/><line x1="9.5" y1="15" x2="14.5" y2="15"/></svg>
+          <span>Low Saturation</span>
+        </button>
+
+        <button class="a11y-toggle" data-effect="highsat" data-group="saturation">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c4 5 6 7.5 6 10a6 6 0 1 1-12 0c0-2.5 2-5 6-10z"/><line x1="9.5" y1="15" x2="14.5" y2="15"/><line x1="12" y1="12.5" x2="12" y2="17.5"/></svg>
+          <span>High Saturation</span>
+        </button>
+
+        <button class="a11y-toggle" data-effect="highlightlinks">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M9 15l6 -6"/><path d="M11 6l.463 -.536a5 5 0 0 1 7.072 7.072l-.535 .464"/><path d="M13 18l-.397 .534a5.068 5.068 0 0 1 -7.127 0a4.972 4.972 0 0 1 0 -7.071l.524 -.535"/></svg>
+          <span>Highlight Links</span>
+        </button>
+
+        <button class="a11y-toggle" data-effect="highlightheadings">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4v6a6 6 0 0 0 12 0v-6"/><path d="M4 20h16"/></svg>
+          <span>Highlight Headings</span>
+        </button>
+
+        <button class="a11y-toggle" data-effect="screenreader">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M15 8a5 5 0 0 1 0 8"/><path d="M17.7 5a9 9 0 0 1 0 14"/><path d="M6 15h-1a1 1 0 0 1 -1 -1v-4a1 1 0 0 1 1 -1h1l3.5 -4.5a.8 .8 0 0 1 1.5 .5v14a.8 .8 0 0 1 -1.5 .5l-3.5 -4.5"/></svg>
+          <span>Screen Reader</span>
+        </button>
+
+        <button class="a11y-toggle" data-effect="readmode">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M3 19a9 9 0 0 1 9 0a9 9 0 0 1 9 0"/><path d="M3 6a9 9 0 0 1 9 0a9 9 0 0 1 9 0"/><path d="M3 6l0 13"/><path d="M12 6l0 13"/><path d="M21 6l0 13"/></svg>
+          <span>Read Mode</span>
+        </button>
+
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ===================== CHATBOT ===================== -->
+<div class="chat-panel" id="chatPanel">
+  <div class="chat-head">
+    <span>AI Assistant powered by PUNB</span>
+    <button id="chatClose" aria-label="Close">
+      <svg class="icon" style="width:16px;height:16px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6l-12 12"/><path d="M6 6l12 12"/></svg>
+    </button>
+  </div>
+  <div class="chat-body">
+    <div class="chat-bubble">
+      <div class="chat-avatar">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><circle cx="9.5" cy="9.5" r="1"/><circle cx="14.5" cy="9.5" r="1"/><path d="M9 14a3.5 3.5 0 0 0 6 0"/></svg>
+      </div>
+      <div>
+        <div class="chat-msg">Hi there!<br><br>I'm your PUNB Virtual Assistant — here to help you explore financing options, business support programmes, entrepreneur directory, and digital services.<br><br>What would you like to know today?</div>
+        <div class="chat-time">Just Now</div>
+      </div>
+    </div>
+  </div>
+  <div class="chat-input">
+    <input type="text" placeholder="Type your message...">
+    <button aria-label="Send">
+      <svg class="icon" style="width:16px;height:16px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14l11 -11"/><path d="M21 3l-6.5 18a.55 .55 0 0 1 -1 0l-3.5 -7l-7 -3.5a.55 .55 0 0 1 0 -1l18 -6.5"/></svg>
+    </button>
+  </div>
+</div>
+<button class="chat-fab" id="chatFab" aria-label="Open chat">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M8 9h8"/><path d="M8 13h6"/><path d="M11.5 19l-3.5 -3h-2a3 3 0 0 1 -3 -3v-7a3 3 0 0 1 3 -3h11a3 3 0 0 1 3 3v7a3 3 0 0 1 -3 3h-2.5l-3 3z"/></svg>
+</button>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
